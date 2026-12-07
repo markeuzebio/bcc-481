@@ -5,7 +5,6 @@ from .forms import MensagemForm
 from .models import Mensagem, Tag
 from django.contrib import messages
 
-
 def index(request):
     mensagens = Mensagem.objects.all()
     return render(request, "home/index.html", {"mensagens": mensagens})
